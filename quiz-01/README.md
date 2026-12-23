@@ -11,9 +11,17 @@ This quiz implements and tests a Roman numeral converter using Python and pytest
 
 ## How to Run
 
-`pytest test_solution.py`
+`pytest test_solution.py -v`
 
 
-## Expected Output
+## Sample Output
 
-`5 passed`
+```text
+test_solution.py::test_single_symbol PASSED                                                                                                    [ 20%]
+test_solution.py::test_multiple_symbols PASSED                                                                                                 [ 40%]
+test_solution.py::test_subtractive_notation PASSED                                                                                             [ 60%]
+test_solution.py::test_mixed_case PASSED                                                                                                       [ 80%]
+test_solution.py::test_invalid_roman PASSED                                                                                                    [100%]
+
+============================== 5 passed in 0.00s ==============================
+```
