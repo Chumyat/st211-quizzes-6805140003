@@ -39,11 +39,13 @@ Show print statements:
 
 When running `pytest test_first.py -v`, the terminal display output:
 
+```text
 test_first.py::test_addition PASSED
 test_first.py::test_string PASSED
 test_first.py::test_list_length PASSED
 
 ============================== 3 passed in 0.01s ==============================
+```
 
 This indicates that all three test functions passed successfully.
 
