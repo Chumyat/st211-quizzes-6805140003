@@ -58,4 +58,4 @@ This indicates that all three test functions passed successfully.
 
 ## Expected Output
 
-All tests should pass successfully.
+All tests pass successfully.
