@@ -80,4 +80,4 @@ The output shows that pytest runs the same test function separately for each par
 
 ## Expected Output
 
-Tests should pass successfully when the input data, expected results, and test conditions are correct. Expected failures marked with `xfail` should be reported as expected rather than ordinary failures.
+Tests pass successfully when the input data, expected results, and test conditions are correct. Expected failures marked with `xfail` are reported as expected rather than ordinary failures.
