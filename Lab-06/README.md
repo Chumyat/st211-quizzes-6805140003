@@ -72,12 +72,46 @@ Run dynamic side-effect tests:
 
 ## Sample Output
 
-Example output when running pytest test_mock_time.py -v:
+Output when running `pytest test_mock_time.py -v`:
 
 ```text
 test_mock_time.py::test_mocked_time PASSED 
 
 ============================== 1 passed in 0.04s ===============================
+```
+
+Output when running `pytest -v`:
+
+```text
+collected 25 items                                                                                                                                   
+
+test_date_utils.py::test_report_name PASSED                                                                                                    [  4%]
+test_mock_basics.py::test_mock_returns_configured_value PASSED                                                                                 [  8%]
+test_mock_basics.py::test_mock_accepts_any_call PASSED                                                                                         [ 12%]
+test_mock_basics.py::test_mock_attributes PASSED                                                                                               [ 16%]
+test_mock_exceptions.py::test_handles_gateway_failure PASSED                                                                                   [ 20%]
+test_mock_time.py::test_mocked_time PASSED                                                                                                     [ 24%]
+test_notifications.py::test_notify_user_without_sending_email PASSED                                                                           [ 28%]
+test_patch_method.py::test_patch_gateway_method PASSED                                                                                         [ 32%]
+test_patch_method_2.py::test_patch_gateway_method PASSED                                                                                       [ 36%]
+test_payment.py::test_order_processing PASSED                                                                                                  [ 40%]
+test_problem.py::test_weather_description PASSED                                                                                               [ 44%]
+test_retry.py::test_succeeds_after_retries PASSED                                                                                              [ 48%]
+test_return_value_example.py::test_get_username PASSED                                                                                         [ 52%]
+test_return_values.py::test_multiple_return_values PASSED                                                                                      [ 56%]
+test_side_effect_func.py::test_dynamic_side_effect PASSED                                                                                      [ 60%]
+test_solution_preview.py::test_hot_weather PASSED                                                                                              [ 64%]
+test_solution_preview.py::test_freezing_weather PASSED                                                                                         [ 68%]
+test_verify_calls.py::test_was_called PASSED                                                                                                   [ 72%]
+test_verify_calls.py::test_was_called_once PASSED                                                                                              [ 76%]
+test_verify_calls.py::test_called_with_arguments PASSED                                                                                        [ 80%]
+test_verify_calls.py::test_call_count PASSED                                                                                                   [ 84%]
+test_verify_payment.py::test_processor_charges_correct_amount PASSED                                                                           [ 88%]
+test_verify_payment.py::test_processor_does_not_charge_on_invalid PASSED                                                                       [ 92%]
+test_weather_decorator.py::test_pleasant_weather PASSED                                                                                        [ 96%]
+test_weather_decorator.py::test_cold_weather PASSED                                                                                            [100%]
+
+============================== 25 passed in 0.15s ===============================
 ```
 
 ## Expected Output
