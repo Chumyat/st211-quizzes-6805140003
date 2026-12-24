@@ -68,5 +68,5 @@ This indicates that both tests passed successfully using reusable fixtures.
 
 ## Expected Output
 
-All tests should pass successfully. Fixtures should provide the required test data, execute setup and teardown procedures correctly, and maintain appropriate test isolation.
+All tests pass successfully. Fixtures provide the required test data, execute setup and teardown procedures correctly, and maintain appropriate test isolation.
 
