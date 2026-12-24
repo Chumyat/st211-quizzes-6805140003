@@ -66,7 +66,7 @@ Show print statements during testing:
 
 ## Sample Output
 
-Example output when running `pytest test_param_ids.py -v`:
+Output when running `pytest test_param_ids.py -v`:
 
 ```text
 test_param_ids.py::test_discount[no_discount] PASSED
