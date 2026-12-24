@@ -7,7 +7,6 @@ The repository is organized by lab and quiz number to make the exercises easy to
 ## Author
 Name: Chu Myat Sandi Tun  
 Student ID: 6805140003
-Course: Automated Software Testing
 
 ## Repository Structure – Labs & Quizzes
 
