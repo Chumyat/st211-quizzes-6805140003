@@ -80,10 +80,10 @@ This indicates that all four collection tests passed successfully.
 
 ## Expected Output
 
-- Collection assertions should pass when the actual and expected values match.
-- Floating-point comparisons should work correctly using `pytest.approx`.
-- Tests should be organized and executed successfully within test classes.
-- Registered markers should allow selective test execution.
-- Skipped tests should appear as `SKIPPED`.
-- Expected failures should appear as `XFAIL`, while unexpected passes may appear as `XPASS`.
-- The pytest configuration should apply the specified settings automatically.
+- Collection assertions pass when the actual and expected values match.
+- Floating-point comparisons work correctly using `pytest.approx`.
+- Tests are organized and executed successfully within test classes.
+- Registered markers allow selective test execution.
+- Skipped tests appear as `SKIPPED`.
+- Expected failures appear as `XFAIL`, while unexpected passes may appear as `XPASS`.
+- The pytest configuration apply the specified settings automatically.
