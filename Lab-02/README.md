@@ -61,4 +61,4 @@ test_negative.py::test_age_as_string_rejected PASSED
 
 ## Expected Output
 
-The tests should verify that valid inputs are accepted, invalid inputs raise the expected exceptions, boundary values are handled correctly, and individual tests run independently without relying on shared state.
+The tests verify that valid inputs are accepted, invalid inputs raise the expected exceptions, boundary values are handled correctly, and individual tests run independently without relying on shared state.
