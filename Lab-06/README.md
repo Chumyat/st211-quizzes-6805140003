@@ -116,4 +116,4 @@ test_weather_decorator.py::test_cold_weather PASSED                             
 
 ## Expected Output
 
-All tests should pass successfully when the mock objects, return values, simulated exceptions, patched dependencies, and test conditions are configured correctly. Mocking allows tests to run without relying on real external services or dependencies.
+All tests pass successfully when the mock objects, return values, simulated exceptions, patched dependencies, and test conditions are configured correctly. Mocking allows tests to run without relying on real external services or dependencies.
