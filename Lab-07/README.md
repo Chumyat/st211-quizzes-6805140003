@@ -65,15 +65,11 @@ This lab introduces code coverage and branch coverage in Python using `pytest` a
 
 **Enforce a minimum coverage requirement of 80%:**
 
-```bash
-pytest --cov=shipping --cov-fail-under=80 test_shipping_complete.py
-```
+`pytest --cov=shipping --cov-fail-under=80 test_shipping_complete.py`
 
 **Run the misleading test example:**
 
-```bash
-pytest --cov=shipping test_misleading.py
-```
+`pytest --cov=shipping test_misleading.py`
 
 *Note: The misleading test itself passes, but the coverage requirement fails because the test does not exercise enough of the shipping code.*
 
